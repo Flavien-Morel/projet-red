@@ -1,6 +1,6 @@
-package Espece
+package Species
 
-func Espece(choice) {
+func Species(choice) {
 	if choice == 1 {
 
 	}

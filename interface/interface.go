@@ -1,0 +1,5 @@
+package interface
+
+fun interface () {
+	
+}
