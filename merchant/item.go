@@ -1,51 +1,35 @@
-package marchand
+package Item
 
 import "fmt"
 
-type component struct{
+func ItemShop() {
 
-	item string
-	
-	//Prix int
+	var i int
 
-}
+	fmt.Print("Type a number: ")
+	fmt.Scan(&i)
 
-
-func marchand() {
-
-	var chain = component {
-	
-		item: chain
-
+	if i >= 1 && i <= 6 {
+		fmt.Println(i)
 	}
 
-	var circuit_board = component {
-
-		item: circuit_board
-
+	if i == 1 {
+		fmt.Println("chain")
+	}
+	if i == 2 {
+		fmt.Println("circuit board")
+	}
+	if i == 3 {
+		fmt.Println("battery")
+	}
+	if i == 4 {
+		fmt.Println("iron ingot")
+	}
+	if i == 5 {
+		fmt.Println("gear")
+	}
+	if i == 6 {
+		fmt.Println("head gasket")
 	}
 
-	var battery = component {
-
-		item: feather
-
-	}
-
-	var iron_ingot = component {
-
-		item: iron_ingot
-
-	}
-	
-	var gear = component {
-
-		item: gear
-
-	}
-
-	var head_gasket = component {
-
-		item: head_gasket
-
-	}
 }

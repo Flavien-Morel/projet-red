@@ -45,11 +45,12 @@ func InterShop() {
 
 	fmt.Println("Hello hero welcom to my shop.What do you want ?")
 
-	fmt.Println("1-fight")
-	fmt.Println("2-iventory")
-	fmt.Println("3-shop")
-	fmt.Println("4-blakcsmith")
-	fmt.Println("5-Leave")
+	fmt.Println("1 chain")
+	fmt.Println("2 circuit board")
+	fmt.Println("3 battery")
+	fmt.Println("4 iron ingot")
+	fmt.Println("5 gear")
+	fmt.Println("6 head gasket")
 
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
