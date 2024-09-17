@@ -1,10 +1,10 @@
-package interface
+package Interface
 
 import (
 	"fmt"
 )
 
-func interface() {
+func Interface() {
 	var i int
 
 	fmt.Println("1-fight")
@@ -19,10 +19,10 @@ func interface() {
 	if i >= 1 && i <= 5 {
 		fmt.Println(i)
 	}
-	interface()
+	Interface()
 }
 
-func InterBlackSmith(){
+func InterBlackSmith() {
 	var i int
 
 	fmt.Println("1-fight")
@@ -37,11 +37,13 @@ func InterBlackSmith(){
 	if i >= 1 && i <= 5 {
 		fmt.Println(i)
 	}
-	interface()
+	InterBlackSmith()
 }
 
-func InterShop(){
+func InterShop() {
 	var i int
+
+	fmt.Println("Hello hero welcom to my shop.What do you want ?")
 
 	fmt.Println("1-fight")
 	fmt.Println("2-iventory")
@@ -55,5 +57,5 @@ func InterShop(){
 	if i >= 1 && i <= 5 {
 		fmt.Println(i)
 	}
-	interface()
+	InterShop()
 }

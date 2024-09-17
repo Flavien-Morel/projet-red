@@ -6,7 +6,7 @@ type component struct{
 
 	item string
 	
-	//Prix float64
+	//Prix int
 
 }
 
