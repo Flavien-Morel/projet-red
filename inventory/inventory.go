@@ -7,6 +7,7 @@ import (
 
 func Addinventory(slot *user.User, item string) {
 	var i = 0
+	var z = 0
 	//#will have to put the inventory variable when it is done
 	//var inventoryUserSlot = user.User
 
@@ -16,13 +17,33 @@ func Addinventory(slot *user.User, item string) {
 	//		fmt.Printf(item)
 	//	}
 	//}
+	for z <= 10 {
+		z++
+		if slot.Inventory[z] == item {
+			fmt.Printf("You already had the item/n")
+			return
+		}
+	}
 	for i <= 10 {
 		i++
 		if slot.Inventory[i] == "" {
 			slot.Inventory[i] = item
-			break
+			fmt.Printf(slot.Inventory[i])
+			fmt.Printf("\n")
+			return
 		}
 	}
-	fmt.Printf("%v", slot.Inventory)
-	fmt.Printf("inventaire plein")
+	fmt.Printf("Full Inventory/n")
+}
+
+func Checkremoveinventory(slot *user.User, item string) {
+	var i = 0
+	for i <= 10 {
+		i++
+		if slot.Inventory[i] == item {
+			slot.Inventory[i] = ""
+			return
+		}
+	}
+	fmt.Printf("You don't have the item")
 }
