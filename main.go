@@ -21,7 +21,7 @@ func main() {
 			break
 		}
 	}
-	var player = user.NewUser(nickname, choice)
+	var player = user.Init(nickname, choice)
 
 	inventory.Addinventory(&player, "Plume")
 	inventory.Addinventory(&player, "joie")
@@ -30,4 +30,5 @@ func main() {
 	fmt.Println(player)
 	inventory.Addinventory(&player, "joie1")
 	fmt.Println(player)
+	user.DisplayInfo(&player)
 }
