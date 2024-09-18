@@ -1,5 +1,5 @@
 package Species
-lol
+
 func Species(choice) {
 	if choice == 1 {
 
