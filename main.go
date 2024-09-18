@@ -3,6 +3,8 @@ package main
 import (
 	"fmt"
 	"projet-red/interface/interface"
+	"projet_red/inventory"
+	"projet_red/user"
 )
 
 //func main() {
@@ -10,8 +12,30 @@ import (
 //	fmt.Println(colored)
 //}
 
-func main () {
+func main() {
+	var nickname string
+	var choice int
+	fmt.Println("let her and your name:")
+	fmt.Print("")
+	fmt.Scan(&nickname)
+	for {
+		fmt.Println("what kind of species do you want to:")
+		fmt.Print("")
+		fmt.Scan(&choice)
 
+		if choice >= 1 && choice <= 3 {
+			break
+		}
+	}
+	var player = user.Init(nickname, choice)
+
+	inventory.Addinventory(&player, "Plume")
+	inventory.Addinventory(&player, "joie")
+	fmt.Println(player)
+	inventory.Checkremoveinventory(&player, "Plume")
+	fmt.Println(player)
+	inventory.Addinventory(&player, "joie1")
+	fmt.Println(player)
+	user.DisplayInfo(&player)
 	interface.Interface()
-
 }

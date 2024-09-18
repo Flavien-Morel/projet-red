@@ -1,5 +1,9 @@
-package marchand
+package merchant
 
-func marchand() {
+import Interfac "projet_red/interface"
+
+func Merchand() {
+
+    Interfac.InterShop()
 
 }
