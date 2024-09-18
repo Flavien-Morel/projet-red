@@ -4,6 +4,7 @@ import (
 	"fmt"
 )
 
+// Gives structure for the player variable
 type User struct {
 	Nickname          string
 	Specie            int
@@ -14,7 +15,7 @@ type User struct {
 	Inventory         [30]string
 }
 
-// nickname
+// Initializes the player's stats at the very beginning
 func Init(nickname string, Specie int) User {
 	var player = User{
 		Nickname:          nickname,
@@ -27,6 +28,7 @@ func Init(nickname string, Specie int) User {
 	return player
 }
 
+// Displays character information
 func DisplayInfo(player *User) {
 	fmt.Println(" _ _ _ _ _ ", player.Nickname, " _ _ _ _ _ ")
 	fmt.Println("Species:", player.Specie)
