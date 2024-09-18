@@ -1,7 +1,8 @@
-package Interface
+package Interfac
 
 import (
 	"fmt"
+	"projet_red/item"
 )
 
 func Interface() {
@@ -55,8 +56,10 @@ func InterShop() {
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
 
-	if i >= 1 && i <= 5 {
-		fmt.Println(i)
+	if i >= 1 && i <= 6 {
+
+		item.ItemShop(i)
+		return
 	}
 	InterShop()
 }

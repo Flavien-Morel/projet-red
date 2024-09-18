@@ -1,13 +1,8 @@
-package Item
+package item
 
 import "fmt"
 
-func ItemShop() {
-
-	var i int
-
-	fmt.Print("Type a number: ")
-	fmt.Scan(&i)
+func ItemShop(i int) {
 
 	if i >= 1 && i <= 6 {
 		fmt.Println(i)
