@@ -1,0 +1,30 @@
+package item
+
+import "fmt"
+
+func ItemShop(i int) {
+
+    if i >= 1 && i <= 6 {
+        fmt.Println(i)
+    }
+
+    if i == 1 {
+        fmt.Println("chain")
+    }
+    if i == 2 {
+        fmt.Println("circuit board")
+    }
+    if i == 3 {
+        fmt.Println("battery")
+    }
+    if i == 4 {
+        fmt.Println("iron ingot")
+    }
+    if i == 5 {
+        fmt.Println("gear")
+    }
+    if i == 6 {
+        fmt.Println("head gasket")
+    }
+
+}
