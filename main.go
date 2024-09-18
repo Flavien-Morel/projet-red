@@ -2,9 +2,32 @@ package main
 
 import (
 	"fmt"
+	"projet_red/inventory"
+	"projet_red/user"
 )
 
 func main() {
-	colored := fmt.Sprintf("\x1b[%dm%s\x1b[0m", 34, "Hello")
-	fmt.Println(colored)
+	var nickname string
+	var choice int
+	fmt.Println("let her and your name:")
+	fmt.Print("")
+	fmt.Scan(&nickname)
+	for {
+		fmt.Println("what kind of species do you want to:")
+		fmt.Print("")
+		fmt.Scan(&choice)
+
+		if choice >= 1 && choice <= 3 {
+			break
+		}
+	}
+	var player = user.NewUser(nickname, choice)
+
+	inventory.Addinventory(&player, "Plume")
+	inventory.Addinventory(&player, "joie")
+	fmt.Println(player)
+	inventory.Checkremoveinventory(&player, "Plume")
+	fmt.Println(player)
+	inventory.Addinventory(&player, "joie1")
+	fmt.Println(player)
 }
