@@ -1,6 +1,10 @@
 package item
 
-import "fmt"
+import (
+	"fmt"
+	"projet_red/inventory"
+	"projet_red/user"
+)
 
 func ItemShop(i int) {
 
@@ -29,7 +33,7 @@ func ItemShop(i int) {
 
 }
 
-func Itemsmith(i int) {
+func Itemsmith(player user.User, i int) {
 
 	var dps int
 
@@ -39,15 +43,24 @@ func Itemsmith(i int) {
 
 	if i == 1 {
 		fmt.Println("chainsword")
-		dps = 50 //dammege
+		dps = 50 //damage
+		inventory.Checkremoveinventory(&player, "chain")
+		inventory.Checkremoveinventory(&player, "iron ingot")
+		inventory.Checkremoveinventory(&player, "gear")
+		inventory.Addinventory(&player, "Plume")
 	}
 	if i == 2 {
 		fmt.Println("energy sword")
 		dps = 100
+		inventory.Checkremoveinventory(&player, "battery")
+		inventory.Checkremoveinventory(&player, "iron ingot")
+		inventory.Checkremoveinventory(&player, "circuit board")
 	}
 	if i == 3 {
 		fmt.Println("whip")
 		dps = 25
+		inventory.Checkremoveinventory(&player, "feather")
+		inventory.Checkremoveinventory(&player, "head gasket")
 	}
 	fmt.Println("DPS:", dps)
 }
