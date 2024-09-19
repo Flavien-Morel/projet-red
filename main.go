@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"projet-red/interface/interface"
+	Interfac "projet-red/interface"
 	"projet_red/inventory"
 	"projet_red/user"
 )
@@ -37,5 +37,5 @@ func main() {
 	inventory.Addinventory(&player, "joie1")
 	fmt.Println(player)
 	user.DisplayInfo(&player)
-	interface.Interface()
+	Interfac.Interface()
 }

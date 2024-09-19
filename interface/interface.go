@@ -2,6 +2,7 @@ package Interfac
 
 import (
 	"fmt"
+	"projet_red/Species"
 	"projet_red/item"
 )
 
@@ -18,9 +19,7 @@ func Interface() {
 	fmt.Scan(&i)
 
 	if i >= 1 && i <= 5 {
-		if i == 4 {
-			InterBlackSmith()
-		}
+		fmt.Println(i)
 	}
 	Interface()
 }
@@ -64,4 +63,24 @@ func InterShop() {
 		return
 	}
 	InterShop()
+}
+func InterSpecie() {
+
+	var i int
+
+	fmt.Println("Welcome,choose your species")
+
+	fmt.Println("1 space marine:the Space Marines, also known as the Adeptus Astartes, are superhuman warriors who fight for the Imperium of Man. They wear mechanised suits of armour and have modified genomes that grant them superhuman strength and endurance.")
+	fmt.Println("2 Orc:the orc is a big green creature ,not very smart but really strong")
+	fmt.Println("3 Tau:The tau is a humanoide alien ,is really smart but not really strong ")
+
+	fmt.Print("Type a number: ")
+	fmt.Scan(&i)
+
+	if i >= 1 && i <= 3 {
+
+		Species.Species(i)
+		return
+	}
+	InterSpecie()
 }
