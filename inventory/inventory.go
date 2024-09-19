@@ -36,7 +36,19 @@ func Addinventory(slot *user.User, item string) {
 	fmt.Printf("Full Inventory/n")
 }
 
-func Checkremoveinventory(slot *user.User, item string) {
+func Checkinventory(slot *user.User, item string) int {
+	var i = 0
+	for i <= 10 {
+		i++
+		if slot.Inventory[i] == item {
+			slot.Inventory[i] = ""
+			return 1
+		}
+	}
+	return 0
+}
+
+func Removeinventory(slot *user.User, item string) {
 	var i = 0
 	for i <= 10 {
 		i++
@@ -45,5 +57,5 @@ func Checkremoveinventory(slot *user.User, item string) {
 			return
 		}
 	}
-	fmt.Printf("You don't have the item")
+	return
 }
