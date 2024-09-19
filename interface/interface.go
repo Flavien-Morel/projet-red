@@ -2,12 +2,16 @@ package Interfac
 
 import (
 	"fmt"
+	"os"
+	"os/exec"
 	"projet_red/Species"
 	"projet_red/item"
 	"projet_red/user"
+	"runtime"
 )
 
 // Displays character information
+
 func DisplayInfo(player *user.User) {
 	var i int
 
@@ -118,4 +122,19 @@ func InterSpecie() {
 		return
 	}
 	InterSpecie()
+}
+
+func ClearConsole() {
+	switch runtime.GOOS {
+	case "windows":
+		cmd := exec.Command("cmd", "/c", "cls")
+		cmd.Stdout = os.Stdout
+		cmd.Run()
+	case "darwin", "linux":
+		cmd := exec.Command("clear")
+		cmd.Stdout = os.Stdout
+		cmd.Run()
+	default:
+		fmt.Println("\n")
+	}
 }
