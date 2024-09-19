@@ -6,6 +6,40 @@ import (
 	"projet_red/user"
 )
 
+// Displays character information
+func DisplayInfo(player *user.User) {
+	var i int
+
+	for {
+
+		fmt.Println(" _ _ _ _ _ ", player.Nickname, " _ _ _ _ _ ")
+		fmt.Println("Species:", player.Specie)
+		fmt.Println("Life_max:", player.Life_max)
+		fmt.Println("Life:", player.Life)
+		fmt.Println("Level:", player.Level)
+		fmt.Println("Inventoryuserslot:", player.Inventoryuserslot)
+
+		fmt.Print("To exit type 1: ")
+		fmt.Scan(&i)
+
+		if i == 1 {
+			return
+		}
+	}
+}
+
+func AccessInventory(player *user.User) {
+	var i int
+
+	fmt.Print("| ")
+	for i < len(player.Inventory) {
+		if player.Inventory[i] != "" {
+			fmt.Print(player.Inventory[i], " | ")
+		}
+		i++
+	}
+}
+
 func Interface() {
 	var i int
 
@@ -65,38 +99,4 @@ func InterShop() {
 		return
 	}
 	InterShop()
-}
-
-// Displays character information
-func DisplayInfo(player *user.User) {
-	var i int
-
-	for {
-
-		fmt.Println(" _ _ _ _ _ ", player.Nickname, " _ _ _ _ _ ")
-		fmt.Println("Species:", player.Specie)
-		fmt.Println("Life_max:", player.Life_max)
-		fmt.Println("Life:", player.Life)
-		fmt.Println("Level:", player.Level)
-		fmt.Println("Inventoryuserslot:", player.Inventoryuserslot)
-
-		fmt.Print("To exit type 1: ")
-		fmt.Scan(&i)
-
-		if i == 1 {
-			return
-		}
-	}
-}
-
-func AccessInventory(player *user.User) {
-	var i int
-
-	fmt.Print("| ")
-	for i < len(player.Inventory) {
-		if player.Inventory[i] != "" {
-			fmt.Print(player.Inventory[i], " | ")
-		}
-		i++
-	}
 }
