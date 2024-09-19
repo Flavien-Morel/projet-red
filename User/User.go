@@ -1,9 +1,5 @@
 package user
 
-import (
-	"fmt"
-)
-
 // Gives structure for the player variable
 type User struct {
 	Nickname          string
@@ -26,14 +22,4 @@ func Init(nickname string, Specie int) User {
 		Inventoryuserslot: 10,
 	}
 	return player
-}
-
-// Displays character information
-func DisplayInfo(player *User) {
-	fmt.Println(" _ _ _ _ _ ", player.Nickname, " _ _ _ _ _ ")
-	fmt.Println("Species:", player.Specie)
-	fmt.Println("Species:", Life_max.Life_max)
-	fmt.Println("Species:", Life.Life)
-	fmt.Println("Species:", Level.Level)
-	fmt.Println("Species:", Specie.Specie)
 }
