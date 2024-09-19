@@ -49,4 +49,5 @@ func Itemsmith(i int) {
 		fmt.Println("whip")
 		dps = 25
 	}
+	fmt.Println("DPS:", dps)
 }
