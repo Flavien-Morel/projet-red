@@ -23,13 +23,3 @@ func Init(nickname string, Specie int) User {
 	}
 	return player
 }
-
-// Displays character information
-//func DisplayInfo(player *User) {
-//	fmt.Println(" _ _ _ _ _ ", player.Nickname, " _ _ _ _ _ ")
-//	fmt.Println("Species:", player.Specie)
-//	fmt.Println("Species:", Life_max.Life_max)
-//	fmt.Println("Species:", Life.Life)
-//	fmt.Println("Species:", Level.Level)
-//	fmt.Println("Species:", Specie.Specie)
-//}
