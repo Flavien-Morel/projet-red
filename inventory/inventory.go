@@ -12,10 +12,10 @@ func Addinventory(slot *user.User, item string) {
 	//var inventoryUserSlot = user.User
 
 	//for i < inventoryUserSlot.Inventory {
-	//    if slot[i]! == "" {
-	//        slot[i] = item
-	//        fmt.Printf(item)
-	//    }
+	//	if slot[i]! == "" {
+	//		slot[i] = item
+	//		fmt.Printf(item)
+	//	}
 	//}
 	for z <= 10 {
 		z++
@@ -36,15 +36,26 @@ func Addinventory(slot *user.User, item string) {
 	fmt.Printf("Full Inventory/n")
 }
 
-func Checkremoveinventory(slot *user.User, item string) int {
+func Checkinventory(slot *user.User, item string) int {
 	var i = 0
-	var chek = 0
 	for i <= 10 {
 		i++
 		if slot.Inventory[i] == item {
 			slot.Inventory[i] = ""
-			chek = 1
+			return 1
 		}
 	}
-	return chek
+	return 0
+}
+
+func Removeinventory(slot *user.User, item string) {
+	var i = 0
+	for i <= 10 {
+		i++
+		if slot.Inventory[i] == item {
+			slot.Inventory[i] = ""
+			return
+		}
+	}
+	return
 }
