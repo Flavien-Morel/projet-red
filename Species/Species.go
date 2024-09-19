@@ -8,15 +8,15 @@ func Species(i int) {
 
 	var caractere [3]string
 
-	if i >= 1 && i <= 3 {
+	if i >= 1 && i <= 3 { //verif imput
 		fmt.Println(i)
 	}
 
 	if i == 1 {
 		fmt.Println("Space Marine")
-		caractere[0] = "100"
-		caractere[1] = "50"
-		caractere[2] = "50"
+		caractere[0] = "100" //pv
+		caractere[1] = "50"  //dammage
+		caractere[2] = "50"  //speed
 	}
 
 	if i == 2 {
