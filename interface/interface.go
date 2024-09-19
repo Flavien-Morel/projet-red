@@ -27,17 +27,20 @@ func Interface() {
 func InterBlackSmith() {
 	var i int
 
-	fmt.Println("1-fight")
-	fmt.Println("2-iventory")
-	fmt.Println("3-shop")
-	fmt.Println("4-blakcsmith")
-	fmt.Println("5-Leave")
+	fmt.Println("Welcome,what do you want ?")
+
+	fmt.Println("1 chainsword")
+	fmt.Println("2 energy sword")
+	fmt.Println("3 whip")
+	fmt.Println("4 Leave")
 
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
 
-	if i >= 1 && i <= 5 {
-		fmt.Println(i)
+	if i >= 1 && i <= 4 {
+
+		item.Itemsmith(i)
+		return
 	}
 	InterBlackSmith()
 }
@@ -53,11 +56,13 @@ func InterShop() {
 	fmt.Println("4 iron ingot")
 	fmt.Println("5 gear")
 	fmt.Println("6 head gasket")
+	fmt.Println("7 feather")
+	fmt.Println("8 leave")
 
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
 
-	if i >= 1 && i <= 6 {
+	if i >= 1 && i <= 8 {
 
 		item.ItemShop(i)
 		return
