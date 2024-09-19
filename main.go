@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"projet-red/interface/interface"
+	Interfac "projet_red/interface"
 	"projet_red/inventory"
 	"projet_red/user"
 )
@@ -31,11 +31,21 @@ func main() {
 
 	inventory.Addinventory(&player, "Plume")
 	inventory.Addinventory(&player, "joie")
+	inventory.Addinventory(&player, "joie1")
+	inventory.Addinventory(&player, "joie3")
+	inventory.Addinventory(&player, "joie4")
+	inventory.Addinventory(&player, "joie5")
+	inventory.Addinventory(&player, "joie6")
+	inventory.Addinventory(&player, "joie7")
+	inventory.Addinventory(&player, "joie8")
+	inventory.Addinventory(&player, "joie9")
+	inventory.Addinventory(&player, "joie10")
 	fmt.Println(player)
 	inventory.Checkremoveinventory(&player, "Plume")
 	fmt.Println(player)
 	inventory.Addinventory(&player, "joie1")
 	fmt.Println(player)
-	user.DisplayInfo(&player)
-	interface.Interface()
+	Interfac.DisplayInfo(&player)
+	//Interfac.Interface()
+	Interfac.AccessInventory(&player)
 }

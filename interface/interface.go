@@ -88,3 +88,15 @@ func DisplayInfo(player *user.User) {
 		}
 	}
 }
+
+func AccessInventory(player *user.User) {
+	var i int
+
+	fmt.Print("| ")
+	for i < len(player.Inventory) {
+		if player.Inventory[i] != "" {
+			fmt.Print(player.Inventory[i], " | ")
+		}
+		i++
+	}
+}
