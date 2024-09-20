@@ -28,8 +28,8 @@ func Addinventory(slot *user.User, item string) {
 		i++
 		if slot.Inventory[i] == "" {
 			slot.Inventory[i] = item
-			fmt.Printf(slot.Inventory[i])
-			fmt.Printf("\n")
+			//fmt.Printf(slot.Inventory[i])
+			//fmt.Printf("\n")
 			return
 		}
 	}

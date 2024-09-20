@@ -24,43 +24,103 @@ func DisplayInfo(player *user.User) {
 		fmt.Println("Level:", player.Level)
 		fmt.Println("Inventoryuserslot:", player.Inventoryuserslot)
 
+		fmt.Println("")
 		fmt.Print("To exit type 1: ")
 		fmt.Scan(&i)
 
 		if i == 1 {
+			ClearConsole()
 			return
 		}
+		ClearConsole()
 	}
 }
 
 func AccessInventory(player *user.User) {
 	var i int
-
-	fmt.Print("| ")
-	for i < len(player.Inventory) {
-		if player.Inventory[i] != "" {
-			fmt.Print(player.Inventory[i], " | ")
+	for {
+		fmt.Print("| ")
+		for i < len(player.Inventory) {
+			if player.Inventory[i] != "" {
+				fmt.Print(player.Inventory[i], " | ")
+			}
+			i++
 		}
-		i++
+
+		fmt.Println("")
+		fmt.Println("")
+		fmt.Print("To exit type 1: ")
+		fmt.Scan(&i)
+
+		if i == 1 {
+			ClearConsole()
+			return
+		}
 	}
 }
 
-func Interface() {
+func Interface(player user.User) {
 	var i int
 
-	fmt.Println("1-fight")
-	fmt.Println("2-iventory")
-	fmt.Println("3-shop")
-	fmt.Println("4-blakcsmith")
-	fmt.Println("5-Leave")
+	fmt.Println("1-Player Info")
+	fmt.Println("2-inventory")
+	fmt.Println("3-fight")
+	fmt.Println("4-shop")
+	fmt.Println("5-blakcsmith")
+	fmt.Println("6-Leave")
 
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
 
-	if i >= 1 && i <= 5 {
-		fmt.Println(i)
+	switch i {
+	case 1:
+		ClearConsole()
+		DisplayInfo(&player)
+	case 2:
+		ClearConsole()
+		AccessInventory(&player)
+	case 3:
+		ClearConsole()
+		fmt.Println("Its not well to be nasty")
+		for {
+			fmt.Println("")
+			fmt.Print("To exit type 1: ")
+			fmt.Scan(&i)
+
+			if i == 1 {
+				break
+			}
+		}
+	case 4:
+		ClearConsole()
+		InterShop()
+		Interface(player)
+	case 5:
+		ClearConsole()
+		//InterBlackSmith()
+		fmt.Println("Watch patiently will forge it and in RTT")
+		for {
+			fmt.Println("")
+			fmt.Print("To exit type 1: ")
+			fmt.Scan(&i)
+
+			if i == 1 {
+				break
+			}
+		}
+	case 6:
+		ClearConsole()
+		fmt.Println("Press ALT+F4")
+		return
+	default:
+		ClearConsole()
+		fmt.Println("Give a number")
+		fmt.Println(" ")
+		Interface(player)
 	}
-	Interface()
+
+	ClearConsole()
+	Interface(player)
 }
 
 func InterBlackSmith() {
@@ -78,6 +138,7 @@ func InterBlackSmith() {
 	if i >= 1 && i <= 5 {
 		fmt.Println(i)
 	}
+	ClearConsole()
 	InterBlackSmith()
 }
 
@@ -92,18 +153,28 @@ func InterShop() {
 	fmt.Println("4 iron ingot")
 	fmt.Println("5 gear")
 	fmt.Println("6 head gasket")
+	fmt.Println("7 leave")
 
+	fmt.Println("")
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
 
 	if i >= 1 && i <= 6 {
-
+		ClearConsole()
 		item.ItemShop(i)
+		fmt.Println("")
 		return
 	}
+
+	if i == 7 {
+		ClearConsole()
+		return
+	}
+	ClearConsole()
 	InterShop()
 }
-func InterSpecie() {
+
+func InterSpecie() int {
 
 	var i int
 
@@ -113,15 +184,16 @@ func InterSpecie() {
 	fmt.Println("2 Orc:the orc is a big green creature ,not very smart but really strong")
 	fmt.Println("3 Tau:The tau is a humanoide alien ,is really smart but not really strong ")
 
-	fmt.Print("Type a number: ")
+	fmt.Print("what kind of species do you want to:")
 	fmt.Scan(&i)
 
 	if i >= 1 && i <= 3 {
 
 		Species.Species(i)
-		return
+		return i
 	}
-	InterSpecie()
+	ClearConsole()
+	return InterSpecie()
 }
 
 func ClearConsole() {

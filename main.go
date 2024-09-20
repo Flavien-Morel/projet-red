@@ -15,37 +15,17 @@ import (
 func main() {
 	var nickname string
 	var choice int
+	Interfac.ClearConsole()
 	fmt.Println("let her and your name:")
 	fmt.Print("")
 	fmt.Scan(&nickname)
-	for {
-		fmt.Println("what kind of species do you want to:")
-		fmt.Print("")
-		fmt.Scan(&choice)
+	Interfac.ClearConsole()
 
-		if choice >= 1 && choice <= 3 {
-			break
-		}
-	}
+	choice = Interfac.InterSpecie()
+	Interfac.ClearConsole()
+
 	var player = user.Init(nickname, choice)
-
 	inventory.Addinventory(&player, "Plume")
-	inventory.Addinventory(&player, "joie")
-	inventory.Addinventory(&player, "joie1")
-	inventory.Addinventory(&player, "joie3")
-	inventory.Addinventory(&player, "joie4")
-	inventory.Addinventory(&player, "joie5")
-	inventory.Addinventory(&player, "joie6")
-	inventory.Addinventory(&player, "joie7")
-	inventory.Addinventory(&player, "joie8")
-	inventory.Addinventory(&player, "joie9")
-	inventory.Addinventory(&player, "joie10")
-	fmt.Println(player)
-	inventory.Checkremoveinventory(&player, "Plume")
-	fmt.Println(player)
-	inventory.Addinventory(&player, "joie1")
-	fmt.Println(player)
-	Interfac.DisplayInfo(&player)
-	Interfac.Interface()
-	Interfac.AccessInventory(&player)
+	Interfac.Interface(player)
+
 }

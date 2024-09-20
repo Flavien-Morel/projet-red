@@ -1,30 +1,28 @@
 package item
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func ItemShop(i int) {
 
-	if i >= 1 && i <= 6 {
-		fmt.Println(i)
-	}
-
 	if i == 1 {
-		fmt.Println("chain")
+		fmt.Println("Give chain")
 	}
 	if i == 2 {
-		fmt.Println("circuit board")
+		fmt.Println("Give circuit board")
 	}
 	if i == 3 {
-		fmt.Println("battery")
+		fmt.Println("Give battery")
 	}
 	if i == 4 {
-		fmt.Println("iron ingot")
+		fmt.Println("Give iron ingot")
 	}
 	if i == 5 {
-		fmt.Println("gear")
+		fmt.Println("Give gear")
 	}
 	if i == 6 {
-		fmt.Println("head gasket")
+		fmt.Println("Give head gasket")
 	}
 
 }
