@@ -14,7 +14,7 @@ import (
 
 func main() {
 	var nickname string
-	var choice int
+	var choice [4]string
 	Interfac.ClearConsole()
 	fmt.Println("let her and your name:")
 	fmt.Print("")

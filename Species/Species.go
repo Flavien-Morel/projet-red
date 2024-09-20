@@ -4,9 +4,9 @@ import (
 	"fmt"
 )
 
-func Species(i int) {
+func Species(i int) [4]string {
 
-	var caractere [3]string
+	var caractere [4]string
 
 	if i >= 1 && i <= 3 { //verif imput
 		fmt.Println(i)
@@ -14,22 +14,26 @@ func Species(i int) {
 
 	if i == 1 {
 		fmt.Println("Space Marine")
-		caractere[0] = "100" //pv
-		caractere[1] = "50"  //dammage
-		caractere[2] = "50"  //speed
+		caractere[0] = "Space Marine" //name
+		caractere[1] = "100"          //pv
+		caractere[2] = "50"           //dammage
+		caractere[3] = "50"           //speed
 	}
 
 	if i == 2 {
 		fmt.Println("Orc")
-		caractere[0] = "150"
-		caractere[1] = "75"
-		caractere[2] = "25"
+		caractere[0] = "Orc" //name
+		caractere[1] = "150" //pv
+		caractere[2] = "75"  //dammage
+		caractere[3] = "25"  //speed
 	}
 
 	if i == 3 {
 		fmt.Println("Tau")
-		caractere[0] = "80"
-		caractere[0] = "30"
-		caractere[0] = "75"
+		caractere[0] = "Tau" //name
+		caractere[1] = "80"  //pv
+		caractere[2] = "30"  //dammage
+		caractere[3] = "75"  //speed
 	}
+	return caractere
 }
