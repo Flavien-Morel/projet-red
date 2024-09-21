@@ -174,7 +174,7 @@ func InterShop() {
 	InterShop()
 }
 
-func InterSpecie() [4]string {
+func InterSpecie() Species.Speciesstruct {
 
 	var i int
 
@@ -189,7 +189,10 @@ func InterSpecie() [4]string {
 
 	if i >= 1 && i <= 3 {
 
-		return Species.Species(i)
+		var caracter = Species.Species(i)
+		if caracter.Name != "error" {
+			return caracter
+		}
 
 	}
 	ClearConsole()

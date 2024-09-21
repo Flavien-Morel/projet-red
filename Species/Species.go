@@ -4,9 +4,14 @@ import (
 	"fmt"
 )
 
-func Species(i int) [4]string {
+type Speciesstruct struct {
+	Name    string
+	Pv      int
+	Dammage int
+	Speed   int
+}
 
-	var caractere [4]string
+func Species(i int) Speciesstruct {
 
 	if i >= 1 && i <= 3 { //verif imput
 		fmt.Println(i)
@@ -14,26 +19,38 @@ func Species(i int) [4]string {
 
 	if i == 1 {
 		fmt.Println("Space Marine")
-		caractere[0] = "Space Marine" //name
-		caractere[1] = "100"          //pv
-		caractere[2] = "50"           //dammage
-		caractere[3] = "50"           //speed
+		var caractere = Speciesstruct{
+			Name:    "Space Marine", //name
+			Pv:      100,            //pv
+			Dammage: 50,             //dammage
+			Speed:   50,             //speed
+		}
+		return caractere
 	}
 
 	if i == 2 {
 		fmt.Println("Orc")
-		caractere[0] = "Orc" //name
-		caractere[1] = "150" //pv
-		caractere[2] = "75"  //dammage
-		caractere[3] = "25"  //speed
+		var caractere = Speciesstruct{
+			Name:    "Orc", //name
+			Pv:      150,   //pv
+			Dammage: 75,    //dammage
+			Speed:   25,    //speed
+		}
+		return caractere
 	}
 
 	if i == 3 {
 		fmt.Println("Tau")
-		caractere[0] = "Tau" //name
-		caractere[1] = "80"  //pv
-		caractere[2] = "30"  //dammage
-		caractere[3] = "75"  //speed
+		var caractere = Speciesstruct{
+			Name:    "Tau", //name
+			Pv:      80,    //pv
+			Dammage: 30,    //dammage
+			Speed:   75,    //speed
+		}
+		return caractere
+	}
+	var caractere = Speciesstruct{
+		Name: "error",
 	}
 	return caractere
 }
