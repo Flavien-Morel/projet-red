@@ -107,7 +107,6 @@ func Interface(player user.User) {
 			if i == 1 {
 				break
 			}
-		}
 	case 6:
 		ClearConsole()
 		fmt.Println("Press ALT+F4")
@@ -141,7 +140,6 @@ func InterBlackSmith(player user.User) {
 		item.Itemsmith(player, i)
 		return
 	}
-	ClearConsole()
 	InterBlackSmith(player)
 }
 
@@ -163,14 +161,14 @@ func InterShop() {
 	fmt.Print("Type a number: ")
 	fmt.Scan(&i)
 
-	if i >= 1 && i <= 6 {
+	if i >= 1 && i <= 7 {
 
 		item.ItemShop(i)
 		fmt.Println("")
 		return
 	}
 
-	if i == 7 {
+	if i == 8 {
 		ClearConsole()
 		return
 	}
