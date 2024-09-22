@@ -31,4 +31,13 @@ func main() {
 	//	dead.Dead(&player)
 	//	player.Life = player.Life - 1
 	//}
+	inventory.Addinventory(&player, "joie")
+	fmt.Println(player)
+	fmt.Println(inventory.Checkinventory(&player, "Plume"))
+	inventory.Removeinventory(&player, "Plume")
+	fmt.Println(player)
+	inventory.Addinventory(&player, "joie1")
+	fmt.Println(player)
+	//user.DisplayInfo(&player)
+	Interfac.Interface()
 }
