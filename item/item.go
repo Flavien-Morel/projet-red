@@ -51,16 +51,16 @@ func Itemsmith(player user.User, i int) {
 	}
 
 	if i == 1 {
-		fmt.Println("chainsword")
-		dps = 50 //damage
-		item1 = inventory.Checkinventory(&player, "chain")
+		fmt.Println("chainsword")                          // nom item
+		dps = 50                                           //damage
+		item1 = inventory.Checkinventory(&player, "chain") //chekf ih then have this item
 		item2 = inventory.Checkinventory(&player, "iron ingot")
 		item3 = inventory.Checkinventory(&player, "gear")
-		if item1 == 1 && item2 == 1 && item3 == 1 {
-			inventory.Removeinventory(&player, "chain")
+		if item1 == 1 && item2 == 1 && item3 == 1 { //verification sythem
+			inventory.Removeinventory(&player, "chain") //remove this item
 			inventory.Removeinventory(&player, "iron ingot")
 			inventory.Removeinventory(&player, "gear")
-			inventory.Addinventory(&player, "chainsword")
+			inventory.Addinventory(&player, "chainsword") //add the imte into player
 		}
 	}
 	if i == 2 {
