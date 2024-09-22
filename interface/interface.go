@@ -123,7 +123,7 @@ func Interface(player user.User) {
 	Interface(player)
 }
 
-func InterBlackSmith() {
+func InterBlackSmith(player user.User) {
 	var i int
 
 	fmt.Println("Welcome,what do you want ?")
@@ -138,7 +138,7 @@ func InterBlackSmith() {
 
 	if i >= 1 && i <= 4 {
 
-		item.Itemsmith(i)
+		item.Itemsmith(player, i)
 		return
 	}
 	ClearConsole()

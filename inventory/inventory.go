@@ -41,7 +41,6 @@ func Checkinventory(slot *user.User, item string) int {
 	for i <= 10 {
 		i++
 		if slot.Inventory[i] == item {
-			slot.Inventory[i] = ""
 			return 1
 		}
 	}
