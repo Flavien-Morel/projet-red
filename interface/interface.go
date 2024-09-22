@@ -4,9 +4,10 @@ import (
 	"fmt"
 	"projet_red/Species"
 	"projet_red/item"
+	"projet_red/user"
 )
 
-func Interface() {
+func Interface(player user.User) {
 	var i int
 
 	fmt.Println("1-fight")
@@ -20,11 +21,14 @@ func Interface() {
 
 	if i >= 1 && i <= 5 {
 		fmt.Println(i)
+		if i == 4 {
+			InterBlackSmith(player)
+		}
 	}
-	Interface()
+	Interface(player)
 }
 
-func InterBlackSmith() {
+func InterBlackSmith(player user.User) {
 	var i int
 
 	fmt.Println("Welcome,what do you want ?")
@@ -39,10 +43,10 @@ func InterBlackSmith() {
 
 	if i >= 1 && i <= 4 {
 
-		item.Itemsmith(i)
+		item.Itemsmith(player, i)
 		return
 	}
-	InterBlackSmith()
+	InterBlackSmith(player)
 }
 
 func InterShop() {

@@ -29,8 +29,9 @@ func main() {
 	}
 	var player = user.Init(nickname, choice)
 
-	inventory.Addinventory(&player, "Plume")
-	inventory.Addinventory(&player, "joie")
+	inventory.Addinventory(&player, "chain")
+	inventory.Addinventory(&player, "gear")
+	inventory.Addinventory(&player, "iron ingot")
 	fmt.Println(player)
 	fmt.Println(inventory.Checkinventory(&player, "Plume"))
 	inventory.Removeinventory(&player, "Plume")
@@ -38,5 +39,5 @@ func main() {
 	inventory.Addinventory(&player, "joie1")
 	fmt.Println(player)
 	//user.DisplayInfo(&player)
-	Interfac.Interface()
+	Interfac.Interface(player)
 }
