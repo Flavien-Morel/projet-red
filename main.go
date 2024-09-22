@@ -26,9 +26,9 @@ func main() {
 	var player = user.Init(nickname, choice)
 	inventory.Addinventory(&player, "Plume")
 	Interfac.Interface(player)
-	///for {
+	//for {
 	//	fmt.Println(player.Life)
-	//	dead.Dead(player)
+	//	dead.Dead(&player)
 	//	player.Life = player.Life - 1
 	//}
 }
