@@ -142,7 +142,7 @@ func InterBlackSmith(player user.User) {
 		return
 	}
 	ClearConsole()
-	InterBlackSmith()
+	InterBlackSmith(player)
 }
 
 func InterShop() {
