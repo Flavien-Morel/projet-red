@@ -2,8 +2,8 @@ package item
 
 import (
 	"fmt"
-	"os/user"
 	"projet_red/inventory"
+	"projet_red/user"
 )
 
 func ItemShop(i int) {
@@ -53,10 +53,15 @@ func Itemsmith(player user.User, i int) {
 	if i == 1 {
 		fmt.Println("chainsword")
 		dps = 50 //damage
-		inventory.Checkremoveinventory(&player, "chain")
-		inventory.Checkremoveinventory(&player, "iron ingot")
-		inventory.Checkremoveinventory(&player, "gear")
-		inventory.Addinventory(&player, "Plume")
+		item1 = inventory.Checkinventory(&player, "chain")
+		item2 = inventory.Checkinventory(&player, "iron ingot")
+		item3 = inventory.Checkinventory(&player, "gear")
+		if item1 == 1 && item2 == 1 && item3 == 1 {
+			inventory.Removeinventory(&player, "chain")
+			inventory.Removeinventory(&player, "iron ingot")
+			inventory.Removeinventory(&player, "gear")
+			inventory.Addinventory(&player, "chainsword")
+		}
 	}
 	if i == 2 {
 		fmt.Println("energy sword")
